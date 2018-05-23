@@ -1,1 +1,1 @@
-API
+[API](https://github.com/ThisNameWasTaken/LFA-T3/wiki/API)
